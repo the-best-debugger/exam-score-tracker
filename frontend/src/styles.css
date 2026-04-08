@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #1a1a1a;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #d9deea;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #c8cedd;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+button {
+  background: #2a5bd7;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #234db7;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.semester-block,
+.subject-block {
+  border: 1px solid #e5e8f1;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.subject-block {
+  background: #fafbff;
+}
+
+.status {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+pre {
+  white-space: pre-wrap;
+  background: #f7f8fc;
+  border-radius: 6px;
+  padding: 12px;
+  border: 1px solid #dce1ef;
+}
