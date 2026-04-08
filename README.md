@@ -62,3 +62,26 @@ If backend URL changes after deployment, update `BACKEND_URL` in `frontend/src/A
 4. Deploy frontend (`frontend/`) on GitHub Pages/Netlify/Vercel
 5. Update `BACKEND_URL` in `frontend/src/App.jsx` to deployed backend URL
 6. Add live URLs in this README
+
+## Pull Request Format (For Submission)
+**PR title format:**  
+`feat: Exam Score Tracker AI - best-of CA + retake semester tracking`
+
+**PR description must include:**
+- One specific sentence describing the personal problem solved
+- Live frontend URL
+- Live backend URL
+- Confirmation that API key is only in backend `.env`
+
+Use this template:
+```md
+## Problem
+I built this because I personally had the problem of manually calculating best-of marks across 5 CAs and retakes for each subject and semester.
+
+## Live URLs
+- Frontend: <your-frontend-url>
+- Backend: <your-backend-url>
+
+## Security Check
+- OPENROUTER_API_KEY is stored only in backend environment variables (.env / Render env), not in frontend files.
+```
